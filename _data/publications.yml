@@ -3,6 +3,11 @@ stats:
   h_index: '26'
   i10_index: '46'
 articles:
+- title: 'Progress in positronium research: From fundamental physics to medical applications'
+  authors: S. Sharma
+  journal: Progress in Particle and Nuclear Physics 153 (2027) 104287
+  year: 2027
+  url: https://doi.org/10.1016/j.ppnp.2026.104287
 - title: 'First direct determination of the pick-off contribution to the ortho-positronium
     decay rate'
   authors: S. Sharma et al.

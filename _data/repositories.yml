@@ -19,3 +19,14 @@ photos:
 overlay:
   title: My Universe
   instructions: "Drag to Rotate | Click to Focus"
+
+# --- LOGIN SCREEN ---
+labels:
+  login:
+    title: "Restricted Access"
+    subtitle: "Please enter the password to view this page."
+    placeholder: "Password"
+    button: "Unlock Personal Page"
+    error_msg: "Incorrect Password."
+    contact_text: "Please contact:"
+    contact_email: "sushil.sharma@uj.edu.pl"

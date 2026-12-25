@@ -13,6 +13,16 @@ articles:
   authors: S. Sharma et al.
   journal: Physics Letters B 879 (2026) 140610
   year: 2026
+- title: 'Feasibility simulation study of positronium lifetime imaging with the Biograph Vision Quadra and J-PET tomographs'
+  authors: S. Parzych... S. Sharma, et al.
+  journal: EJNMMI Phys. 13 (2026) 102
+  year: 2026
+  url: https://doi.org/10.1186/s40658-026-00920-1
+- title: 'First ex-vivo positronium imaging of tissues with modular J-PET scanner using 44Sc radionuclide'
+  authors: K. Kubat, M. Das, S. Sharma, et al.
+  journal: Zeitschrift für Medizinische Physik 36 (2026) 357-365
+  year: 2026
+  url: https://doi.org/10.1016/j.zemedi.2026.03.004
 - title: 'Exploring Maximum Likelihood and Bayesian Approaches for Two-Dimensional
     Image Restoration: A Machine Learning Perspective'
   authors: K. Topolnicki, S. Sharma, Yu. Volkotrub, M. Das
@@ -38,6 +48,16 @@ articles:
   journal: Nucl. Instrum. Meth. A 1086 (2026) 171311
   year: 2026
   url: https://doi.org/10.1016/j.nima.2026.171311
+- title: 'Feasibility of H̄ Annihilation-Vertex Reconstruction with Modular J-PET: A Simulation-Based Study'
+  authors: P. Pandey, S. Sharma, P. Moskal, et al.
+  journal: Acta Phys. Polon. A 148 (6) (2025) S169
+  year: 2025
+  url: https://doi.org/10.12693/APhysPolA.148.S169
+- title: 'Classification of Signal Events for Entanglement Studies with J-PET Using Machine Learning Techniques'
+  authors: D. Kumar, S. Sharma, P. Moskal
+  journal: Acta Phys. Polon. A 148 (6) (2025) S105
+  year: 2025
+  url: https://doi.org/10.12693/APhysPolA.148.S105
 - title: Feasibility Study of Using Detector-Scattered Photons for Attenuation Correction
     in CT-less PET Imaging
   authors: Satyam Tiwari... Sushil Sharma, et al.
@@ -284,6 +304,11 @@ articles:
   authors: B. Jasińska... S. Sharma, et al.
   journal: Acta Phys. Polon. A 132 (2017)
   year: 2017
+- title: Human Tissues Investigation Using PALS Technique
+  authors: B. Jasińska... S. Sharma, et al.
+  journal: Acta Phys. Polon. B 48 (2017) 1737
+  year: 2017
+  url: https://doi.org/10.5506/APhysPolB.48.1737
 - title: Preliminary Studies of J-PET Detector Spatial Resolution
   authors: M. Pawlik-Niedźwiecka... S. Sharma, et al.
   journal: Acta Phys. Polon. A 132 (2017)
